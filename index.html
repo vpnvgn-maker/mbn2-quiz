@@ -22,17 +22,12 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont,
-        "Segoe UI", "Noto Sans Thai", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Thai", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.55;
     }
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 16px;
-    }
+    .container { max-width: 900px; margin: 0 auto; padding: 16px; }
     header {
       display: flex;
       flex-wrap: wrap;
@@ -43,8 +38,8 @@
       padding-bottom: 12px;
       border-bottom: 1px solid var(--border);
     }
-    h1 { font-size: 1.4rem; margin: 0; }
-    .subtitle { color: var(--muted); font-size: 0.85rem; }
+    h1 { font-size: 1.35rem; margin: 0; }
+    .subtitle { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -52,14 +47,9 @@
       padding: 16px;
       margin-bottom: 14px;
     }
-    .row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     .section-label {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--muted);
       text-transform: uppercase;
       letter-spacing: 0.04em;
@@ -78,50 +68,36 @@
       padding: 7px 12px;
       cursor: pointer;
     }
-    input[type="text"] {
-      cursor: text;
-      width: 100%;
-      background: var(--bg);
-    }
+    input[type="text"] { cursor: text; width: 100%; background: var(--bg); }
     button:hover:not(:disabled) { filter: brightness(1.1); }
-    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
     button.active {
       background: var(--primary);
       border-color: var(--primary);
       color: #fff;
       font-weight: 600;
     }
-    button.src-real.active {
-      background: var(--real);
-      border-color: var(--real);
-    }
-    button.src-ai.active {
-      background: var(--ai);
-      border-color: var(--ai);
-    }
+    button.src-real.active { background: var(--real); border-color: var(--real); }
+    button.src-ai.active { background: var(--ai); border-color: var(--ai); }
     .btn-primary {
       background: var(--primary);
       border-color: var(--primary);
       color: #fff;
       font-weight: 600;
     }
-    .btn-ghost {
-      background: transparent;
-      border: 1px solid var(--border);
-    }
+    .btn-ghost { background: transparent; border: 1px solid var(--border); }
+    .small-btn { font-size: 0.78rem; padding: 5px 10px; }
     .import-lbl {
       padding: 7px 12px;
       border-radius: 8px;
       cursor: pointer;
       font-size: 0.9rem;
       border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
       display: inline-block;
     }
-    .chip-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
+    .chip-grid { display: flex; flex-wrap: wrap; gap: 6px; }
     .chip {
       font-size: 0.8rem;
       padding: 5px 10px;
@@ -134,20 +110,16 @@
       align-items: center;
       gap: 6px;
     }
-    .chip.active {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #fff;
-    }
+    .chip.active { background: var(--primary); border-color: var(--primary); color: #fff; }
     .chip .cnt {
-      background: rgba(255, 255, 255, 0.14);
+      background: rgba(255,255,255,0.14);
       padding: 1px 6px;
       border-radius: 999px;
       font-size: 0.72rem;
     }
     .stats-bar {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
       gap: 8px;
       margin-bottom: 14px;
     }
@@ -155,11 +127,11 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 10px;
+      padding: 10px 6px;
       text-align: center;
     }
-    .stat-val { font-size: 1.25rem; font-weight: 700; }
-    .stat-lbl { font-size: 0.75rem; color: var(--muted); }
+    .stat-val { font-size: 1.2rem; font-weight: 700; }
+    .stat-lbl { font-size: 0.72rem; color: var(--muted); }
     .q-header {
       display: flex;
       flex-wrap: wrap;
@@ -168,26 +140,13 @@
       gap: 8px;
       margin-bottom: 10px;
     }
-    .badge {
-      font-size: 0.72rem;
-      padding: 2px 8px;
-      border-radius: 999px;
-      font-weight: 600;
-    }
-    .b-real { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; }
-    .b-ai { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; }
-    .b-year { background: rgba(59, 130, 246, 0.18); color: #93c5fd; }
-    .b-lec { background: rgba(245, 158, 11, 0.16); color: #fcd34d; }
-    .q-stem {
-      font-size: 1.02rem;
-      margin-bottom: 14px;
-      font-weight: 500;
-    }
-    .options {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
+    .badge { font-size: 0.72rem; padding: 2px 8px; border-radius: 999px; font-weight: 600; }
+    .b-real { background: rgba(16,185,129,0.18); color: #6ee7b7; }
+    .b-ai { background: rgba(168,85,247,0.2); color: #d8b4fe; }
+    .b-year { background: rgba(59,130,246,0.18); color: #93c5fd; }
+    .b-lec { background: rgba(245,158,11,0.16); color: #fcd34d; }
+    .q-stem { font-size: 1.02rem; margin-bottom: 14px; font-weight: 500; }
+    .options { display: flex; flex-direction: column; gap: 8px; }
     .opt {
       display: flex;
       gap: 10px;
@@ -203,26 +162,14 @@
       cursor: pointer;
     }
     .opt:hover:not(:disabled) { border-color: var(--primary); }
-    .opt.correct {
-      background: rgba(16, 185, 129, 0.18);
-      border-color: var(--real);
-      color: #d1fae5;
-    }
-    .opt.wrong {
-      background: rgba(239, 68, 68, 0.18);
-      border-color: var(--danger);
-      color: #fee2e2;
-    }
-    .opt-letter {
-      font-weight: 700;
-      min-width: 20px;
-      color: var(--muted);
-    }
+    .opt.correct { background: rgba(16,185,129,0.18); border-color: var(--real); color: #d1fae5; }
+    .opt.wrong { background: rgba(239,68,68,0.18); border-color: var(--danger); color: #fee2e2; }
+    .opt-letter { font-weight: 700; min-width: 20px; color: var(--muted); }
     .expl {
       margin-top: 12px;
       padding: 12px;
       border-radius: 10px;
-      background: rgba(59, 130, 246, 0.1);
+      background: rgba(59,130,246,0.1);
       border-left: 3px solid var(--primary);
       font-size: 0.9rem;
     }
@@ -234,28 +181,26 @@
       margin-top: 14px;
     }
     .hidden { display: none !important; }
-    .status {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-    .error-box {
-      background: rgba(239, 68, 68, 0.12);
-      border: 1px solid var(--danger);
-      color: #fecaca;
+    .status { font-size: 0.85rem; color: var(--muted); }
+    .alert {
+      background: rgba(245,158,11,0.14);
+      border: 1px solid var(--warn);
+      color: #fde68a;
       padding: 12px;
       border-radius: 10px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       margin-bottom: 14px;
     }
-    details summary {
-      cursor: pointer;
-      font-weight: 600;
-      color: var(--text);
-      user-select: none;
+    .alert.err {
+      background: rgba(239,68,68,0.14);
+      border-color: var(--danger);
+      color: #fecaca;
     }
-    .small-btn {
-      font-size: 0.78rem;
-      padding: 4px 8px;
+    details summary { cursor: pointer; font-weight: 600; color: var(--text); user-select: none; }
+    .jump-input {
+      width: 68px !important;
+      text-align: center;
+      padding: 5px 6px !important;
     }
   </style>
 </head>
@@ -264,107 +209,63 @@
     <header>
       <div>
         <h1>MBN2 Quiz Master</h1>
-        <div class="subtitle" id="loadStatus">
-          กำลังโหลดข้อสอบจาก mbn2_questions.json...
-        </div>
+        <div class="subtitle" id="loadStatus">กำลังโหลดข้อสอบ...</div>
       </div>
       <div class="row">
         <button id="modeQuizBtn" class="active">โหมดทำข้อสอบ</button>
         <button id="modeStudyBtn">โหมดอ่านเฉลย</button>
         <label class="import-lbl">
           นำเข้า JSON
-          <input type="file" id="fileInput" accept=".json" class="hidden" />
+          <input type="file" id="fileInput" accept=".json,application/json" class="hidden" />
         </label>
       </div>
     </header>
 
-    <div id="errorBox" class="error-box hidden"></div>
+    <div id="alertBox" class="alert hidden"></div>
 
     <div class="card">
       <div class="section-label" style="margin-top:0;">
-        <span>แหล่งที่มาของข้อสอบ (Source)</span>
+        <span>แหล่งที่มา (Source)</span>
         <span id="filteredCountLabel">0 ข้อ</span>
       </div>
       <div class="row">
-        <button class="src-btn active" data-src="all">
-          ผสมทั้งหมด (Real + AI)
-        </button>
-        <button class="src-btn src-real" data-src="real">
-          เฉพาะข้อสอบจริง
-        </button>
-        <button class="src-btn src-ai" data-src="ai">
-          เฉพาะข้อสอบ AI
-        </button>
-        <button id="bookmarkFilterBtn" class="btn-ghost">
-          ★ เฉพาะที่บุ๊กมาร์ก
-        </button>
+        <button class="src-btn active" data-src="all">ผสมทั้งหมด (Real + AI)</button>
+        <button class="src-btn src-real" data-src="real">เฉพาะข้อสอบจริง</button>
+        <button class="src-btn src-ai" data-src="ai">เฉพาะข้อสอบ AI</button>
+        <button id="bookmarkFilterBtn" class="btn-ghost">★ บุ๊กมาร์ก</button>
         <button id="shuffleBtn" class="btn-ghost">สลับข้อ</button>
       </div>
 
-      <div class="section-label">
-        <span>ปี / ชุดข้อสอบ (Year)</span>
-      </div>
+      <div class="section-label"><span>ปี / ชุดข้อสอบ (Year)</span></div>
       <div class="chip-grid" id="yearChips"></div>
 
-      <div class="section-label">
-        <span>ค้นหาคำสำคัญ</span>
-      </div>
-      <input
-        type="text"
-        id="searchInput"
-        placeholder="เช่น acetaminophen, CYP2E1, bilirubin..."
-      />
+      <div class="section-label"><span>ค้นหาคำสำคัญ</span></div>
+      <input type="text" id="searchInput" placeholder="เช่น acetaminophen, CYP2E1, bilirubin, statin..." />
 
       <details style="margin-top:12px;" open>
         <summary>หัวข้อ Lecture (L1–L23)</summary>
         <div class="row" style="margin:8px 0;">
-          <button id="selectAllLec" class="btn-ghost small-btn">
-            เลือกทั้งหมด
-          </button>
-          <button id="clearLec" class="btn-ghost small-btn">
-            ล้างตัวเลือก
-          </button>
+          <button id="selectAllLec" class="btn-ghost small-btn">เลือกทั้งหมด</button>
+          <button id="clearLec" class="btn-ghost small-btn">ล้างตัวเลือก</button>
         </div>
         <div class="chip-grid" id="lecChips"></div>
       </details>
 
       <div class="row" style="margin-top:14px;justify-content:space-between;">
         <div class="row">
-          <button id="resetProgressBtn" class="btn-ghost small-btn">
-            ล้างคำตอบที่ทำแล้ว
-          </button>
-          <button
-            id="retryWrongBtn"
-            class="btn-ghost small-btn hidden"
-            style="border-color:var(--warn);color:#fcd34d;"
-          >
-            ทำเฉพาะข้อที่ผิด
-          </button>
+          <button id="resetProgressBtn" class="btn-ghost small-btn">ล้างคำตอบที่ทำแล้ว</button>
+          <button id="reloadBtn" class="btn-ghost small-btn">โหลดไฟล์ใหม่</button>
+          <button id="retryWrongBtn" class="btn-ghost small-btn hidden" style="border-color:var(--warn);color:#fcd34d;">ทำเฉพาะข้อที่ผิด</button>
         </div>
       </div>
     </div>
 
     <div class="stats-bar">
-      <div class="stat">
-        <div class="stat-val" id="statTotal">0</div>
-        <div class="stat-lbl">ข้อที่กรองได้</div>
-      </div>
-      <div class="stat">
-        <div class="stat-val" id="statAnswered">0</div>
-        <div class="stat-lbl">ตอบแล้ว</div>
-      </div>
-      <div class="stat">
-        <div class="stat-val" style="color:var(--real);" id="statCorrect">0</div>
-        <div class="stat-lbl">ตอบถูก</div>
-      </div>
-      <div class="stat">
-        <div class="stat-val" style="color:var(--danger);" id="statWrong">0</div>
-        <div class="stat-lbl">ตอบผิด</div>
-      </div>
-      <div class="stat">
-        <div class="stat-val" id="statAcc">0%</div>
-        <div class="stat-lbl">ความแม่นยำ</div>
-      </div>
+      <div class="stat"><div class="stat-val" id="statTotal">0</div><div class="stat-lbl">ข้อที่กรองได้</div></div>
+      <div class="stat"><div class="stat-val" id="statAnswered">0</div><div class="stat-lbl">ตอบแล้ว</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--real);" id="statCorrect">0</div><div class="stat-lbl">ตอบถูก</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--danger);" id="statWrong">0</div><div class="stat-lbl">ตอบผิด</div></div>
+      <div class="stat"><div class="stat-val" id="statAcc">0%</div><div class="stat-lbl">ความแม่นยำ</div></div>
     </div>
 
     <div class="card">
@@ -373,6 +274,288 @@
       </div>
       <div id="questionBox" class="hidden">
         <div class="q-header">
+          <div class="row">
+            <strong id="qNumber">ข้อ 1</strong>
+            <span class="badge" id="qSourceBadge"></span>
+            <span class="badge b-year" id="qYearBadge"></span>
+            <span class="badge b-lec" id="qLecBadge"></span>
+          </div>
+          <button id="bookmarkBtn" class="btn-ghost small-btn">☆ บุ๊กมาร์ก</button>
+        </div>
+
+        <div class="q-stem" id="qStem"></div>
+        <div class="options" id="qOptions"></div>
+        <div class="expl hidden" id="qExpl"></div>
+
+        <div class="nav-bar">
+          <button id="prevBtn">← ก่อนหน้า</button>
+          <div class="row" style="gap:6px;">
+            <span class="status" id="qCounter">1 / 1</span>
+            <input type="text" id="jumpInput" class="jump-input" placeholder="ไปข้อ..." />
+          </div>
+          <button id="nextBtn" class="btn-primary">ถัดไป →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var LETTERS = ["A", "B", "C", "D", "E"];
+      var STORE_KEY = "mbn2_quiz_state_v2";
+      var DATA_CACHE_KEY = "mbn2_quiz_custom_data_v1";
+
+      var allQuestions = [];
+      var filtered = [];
+      var currentIndex = 0;
+
+      var state = {
+        mode: "quiz",
+        source: "all",
+        selectedYears: {},
+        selectedLecs: {},
+        onlyBookmarks: false,
+        onlyWrong: false,
+        shuffled: false,
+        search: "",
+        answers: {},
+        bookmarks: {}
+      };
+
+      function showAlert(msg, isErr) {
+        var box = document.getElementById("alertBox");
+        box.textContent = msg;
+        box.className = "alert" + (isErr ? " err" : "");
+        box.classList.remove("hidden");
+      }
+
+      function hideAlert() {
+        document.getElementById("alertBox").classList.add("hidden");
+      }
+
+      function loadSavedState() {
+        try {
+          var raw = localStorage.getItem(STORE_KEY);
+          if (raw) {
+            var s = JSON.parse(raw);
+            if (s && s.answers) state.answers = s.answers;
+            if (s && s.bookmarks) state.bookmarks = s.bookmarks;
+          }
+        } catch (e) {}
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORE_KEY, JSON.stringify({
+            answers: state.answers,
+            bookmarks: state.bookmarks
+          }));
+        } catch (e) {}
+      }
+
+      function countSelected(obj) {
+        var n = 0;
+        for (var k in obj) {
+          if (Object.prototype.hasOwnProperty.call(obj, k) && obj[k]) n++;
+        }
+        return n;
+      }
+
+      function loadDefaultJSON() {
+        var statusEl = document.getElementById("loadStatus");
+        statusEl.textContent = "กำลังโหลด mbn2_questions.json...";
+        hideAlert();
+
+        var url = "./mbn2_questions.json?t=" + new Date().getTime();
+        fetch(url, { cache: "no-store" })
+          .then(function (res) {
+            if (!res.ok) {
+              throw new Error("HTTP " + res.status + " ไม่พบไฟล์ mbn2_questions.json");
+            }
+            return res.json();
+          })
+          .then(function (data) {
+            if (!Array.isArray(data) || data.length === 0) {
+              statusEl.textContent = "ไฟล์ mbn2_questions.json ว่างเปล่า (0 ข้อ)";
+              showAlert(
+                "โหลดไฟล์ mbn2_questions.json สำเร็จแต่ข้อมูลข้างในมี 0 ข้อ (เป็น []) — กรุณากดปุ่ม 'นำเข้า JSON' มุมขวาบนเพื่อเลือกไฟล์ที่แปลงแล้ว หรืออัปโหลดไฟล์ใหม่ทับบน GitHub ครับ",
+                false
+              );
+              allQuestions = [];
+              renderFilterChips();
+              applyFilters();
+              return;
+            }
+            initData(data, "โหลดสำเร็จ " + data.length + " ข้อ");
+          })
+          .catch(function (err) {
+            statusEl.textContent = "โหลดอัตโนมัติไม่สำเร็จ";
+            showAlert(
+              "ไม่สามารถโหลด mbn2_questions.json อัตโนมัติได้ (" + err.message + ") — กดปุ่ม 'นำเข้า JSON' มุมขวาบนเพื่อเลือกไฟล์จากเครื่องได้ทันทีครับ",
+              true
+            );
+          });
+      }
+
+      function initData(data, msg) {
+        allQuestions = Array.isArray(data) ? data : [];
+        document.getElementById("loadStatus").textContent = msg;
+        renderFilterChips();
+        applyFilters();
+      }
+
+      function getUniqueYears() {
+        var counts = {};
+        for (var i = 0; i < allQuestions.length; i++) {
+          var y = allQuestions[i].year || "Other";
+          counts[y] = (counts[y] || 0) + 1;
+        }
+        var order = ["MBN 49", "MBN 50", "MBN 51", "MBN2 52FMT", "AI Generated", "Other"];
+        return Object.keys(counts).sort(function (a, b) {
+          var ia = order.indexOf(a);
+          var ib = order.indexOf(b);
+          return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+        }).map(function (k) {
+          return { name: k, count: counts[k] };
+        });
+      }
+
+      function getUniqueLecs() {
+        var counts = {};
+        for (var i = 0; i < allQuestions.length; i++) {
+          var l = allQuestions[i].lecture || "Other / Unclassified";
+          counts[l] = (counts[l] || 0) + 1;
+        }
+        return Object.keys(counts).sort(function (a, b) {
+          var ma = a.match(/L(\d+)/);
+          var mb = b.match(/L(\d+)/);
+          var na = ma ? parseInt(ma[1], 10) : 99;
+          var nb = mb ? parseInt(mb[1], 10) : 99;
+          if (na !== nb) return na - nb;
+          return a < b ? -1 : (a > b ? 1 : 0);
+        }).map(function (k) {
+          return { name: k, count: counts[k] };
+        });
+      }
+
+      function renderFilterChips() {
+        var yearBox = document.getElementById("yearChips");
+        yearBox.innerHTML = "";
+        getUniqueYears().forEach(function (item) {
+          var btn = document.createElement("button");
+          btn.className = "chip" + (state.selectedYears[item.name] ? " active" : "");
+          btn.textContent = item.name + " ";
+          var span = document.createElement("span");
+          span.className = "cnt";
+          span.textContent = item.count;
+          btn.appendChild(span);
+          btn.onclick = function () {
+            if (state.selectedYears[item.name]) delete state.selectedYears[item.name];
+            else state.selectedYears[item.name] = true;
+            renderFilterChips();
+            applyFilters();
+          };
+          yearBox.appendChild(btn);
+        });
+
+        var lecBox = document.getElementById("lecChips");
+        lecBox.innerHTML = "";
+        getUniqueLecs().forEach(function (item) {
+          var btn = document.createElement("button");
+          btn.className = "chip" + (state.selectedLecs[item.name] ? " active" : "");
+          btn.textContent = item.name + " ";
+          var span = document.createElement("span");
+          span.className = "cnt";
+          span.textContent = item.count;
+          btn.appendChild(span);
+          btn.onclick = function () {
+            if (state.selectedLecs[item.name]) delete state.selectedLecs[item.name];
+            else state.selectedLecs[item.name] = true;
+            renderFilterChips();
+            applyFilters();
+          };
+          lecBox.appendChild(btn);
+        });
+      }
+
+      function applyFilters() {
+        var kw = state.search.trim().toLowerCase();
+        var hasYear = countSelected(state.selectedYears) > 0;
+        var hasLec = countSelected(state.selectedLecs) > 0;
+
+        filtered = allQuestions.filter(function (q) {
+          if (state.source !== "all" && q.source !== state.source) return false;
+          var y = q.year || "Other";
+          if (hasYear && !state.selectedYears[y]) return false;
+          var l = q.lecture || "Other / Unclassified";
+          if (hasLec && !state.selectedLecs[l]) return false;
+          if (state.onlyBookmarks && !state.bookmarks[q.id]) return false;
+          if (state.onlyWrong) {
+            var picked = state.answers[q.id];
+            if (picked === undefined || picked === q.answer) return false;
+          }
+          if (kw) {
+            var opts = Array.isArray(q.options) ? q.options.join(" ") : "";
+            var blob = ((q.question || "") + " " + opts + " " + (q.tag || "") + " " + (q.explanation || "")).toLowerCase();
+            if (blob.indexOf(kw) === -1) return false;
+          }
+          return true;
+        });
+
+        if (state.shuffled) {
+          filtered = filtered.slice();
+          for (var i = filtered.length - 1; i > 0; i--) {
+            var j = Math.floor(Math.random() * (i + 1));
+            var tmp = filtered[i];
+            filtered[i] = filtered[j];
+            filtered[j] = tmp;
+          }
+        }
+
+        currentIndex = 0;
+        document.getElementById("filteredCountLabel").textContent = filtered.length + " ข้อ";
+        updateStats();
+        renderQuestion();
+      }
+
+      function updateStats() {
+        var answered = 0, correct = 0, wrong = 0;
+        for (var i = 0; i < filtered.length; i++) {
+          var q = filtered[i];
+          var picked = state.answers[q.id];
+          if (picked !== undefined) {
+            answered++;
+            if (picked === q.answer) correct++;
+            else wrong++;
+          }
+        }
+        document.getElementById("statTotal").textContent = filtered.length;
+        document.getElementById("statAnswered").textContent = answered;
+        document.getElementById("statCorrect").textContent = correct;
+        document.getElementById("statWrong").textContent = wrong;
+        document.getElementById("statAcc").textContent = answered ? Math.round((correct / answered) * 100) + "%" : "0%";
+        var retryBtn = document.getElementById("retryWrongBtn");
+        retryBtn.classList.toggle("hidden", wrong === 0 && !state.onlyWrong);
+        retryBtn.textContent = state.onlyWrong ? "แสดงทุกข้อกลับมา" : "ทำเฉพาะข้อที่ผิด (" + wrong + ")";
+      }
+
+      function renderQuestion() {
+        var empty = document.getElementById("emptyState");
+        var box = document.getElementById("questionBox");
+        if (filtered.length === 0) {
+          empty.classList.remove("hidden");
+          box.classList.add("hidden");
+          return;
+        }
+        empty.classList.add("hidden");
+        box.classList.remove("hidden");
+
+        var q = filtered[currentIndex];
+        var picked = state.answers[q.id];
+        var showAnswer = state.mode === "study" || picked !== undefined;
+
+        document.getElementById("qNumber").textContent = "ข้อ " + q.id;
+        var srcBadge = document.getElementById( class="q-header">
           <div class="row">
             <strong id="qNumber">ข้อที่ 1</strong>
             <span class="badge" id="qSourceBadge"></span>
