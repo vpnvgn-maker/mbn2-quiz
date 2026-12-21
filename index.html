@@ -6,6 +6,22 @@
   <title>MBN2 Quiz Master</title>
   <style>
     :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-2: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #2563eb;
+      --real: #059669;
+      --ai: #7c3aed;
+      --danger: #dc2626;
+      --warn: #d97706;
+      --border: #cbd5e1;
+      --radius: 12px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+    }
+    body.dark .chip .cnt { background: rgba(255,255,255,0.14); }
+    body.dark {
       --bg: #0f172a;
       --surface: #1e293b;
       --surface-2: #334155;
@@ -17,13 +33,13 @@
       --danger: #ef4444;
       --warn: #f59e0b;
       --border: #334155;
-      --radius: 12px;
+      --shadow: none;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Thai", sans-serif;
-      background: var(--bg);
+      background: var(--surface);
       color: var(--text);
       line-height: 1.55;
     }
@@ -46,6 +62,7 @@
       border-radius: var(--radius);
       padding: 16px;
       margin-bottom: 14px;
+      box-shadow: var(--shadow);
     }
     .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     .section-label {
@@ -111,8 +128,9 @@
       gap: 6px;
     }
     .chip.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .chip.active .cnt { background: rgba(255,255,255,0.25); }
     .chip .cnt {
-      background: rgba(255,255,255,0.14);
+      background: rgba(15,23,42,0.08);
       padding: 1px 6px;
       border-radius: 999px;
       font-size: 0.72rem;
@@ -141,10 +159,14 @@
       margin-bottom: 10px;
     }
     .badge { font-size: 0.72rem; padding: 2px 8px; border-radius: 999px; font-weight: 600; }
-    .b-real { background: rgba(16,185,129,0.18); color: #6ee7b7; }
-    .b-ai { background: rgba(168,85,247,0.2); color: #d8b4fe; }
-    .b-year { background: rgba(59,130,246,0.18); color: #93c5fd; }
-    .b-lec { background: rgba(245,158,11,0.16); color: #fcd34d; }
+    .b-real { background: #d1fae5; color: #065f46; }
+    body.dark .b-real { background: rgba(16,185,129,0.18); color: #6ee7b7; }
+    .b-ai { background: #ede9fe; color: #5b21b6; }
+    body.dark .b-ai { background: rgba(168,85,247,0.2); color: #d8b4fe; }
+    .b-year { background: #dbeafe; color: #1e40af; }
+    body.dark .b-year { background: rgba(59,130,246,0.18); color: #93c5fd; }
+    .b-lec { background: #fef3c7; color: #92400e; }
+    body.dark .b-lec { background: rgba(245,158,11,0.16); color: #fcd34d; }
     .q-stem { font-size: 1.02rem; margin-bottom: 14px; font-weight: 500; }
     .options { display: flex; flex-direction: column; gap: 8px; }
     .opt {
@@ -162,14 +184,16 @@
       cursor: pointer;
     }
     .opt:hover:not(:disabled) { border-color: var(--primary); }
-    .opt.correct { background: rgba(16,185,129,0.18); border-color: var(--real); color: #d1fae5; }
-    .opt.wrong { background: rgba(239,68,68,0.18); border-color: var(--danger); color: #fee2e2; }
+    .opt.correct { background: #ecfdf5; border-color: var(--real); color: #064e3b; }
+    body.dark .opt.correct { background: rgba(16,185,129,0.18); border-color: var(--real); color: #d1fae5; }
+    .opt.wrong { background: #fef2f2; border-color: var(--danger); color: #7f1d1d; }
+    body.dark .opt.wrong { background: rgba(239,68,68,0.18); border-color: var(--danger); color: #fee2e2; }
     .opt-letter { font-weight: 700; min-width: 20px; color: var(--muted); }
     .expl {
       margin-top: 12px;
       padding: 12px;
       border-radius: 10px;
-      background: rgba(59,130,246,0.1);
+      background: #eff6ff;
       border-left: 3px solid var(--primary);
       font-size: 0.9rem;
     }
@@ -183,18 +207,18 @@
     .hidden { display: none !important; }
     .status { font-size: 0.85rem; color: var(--muted); }
     .alert {
-      background: rgba(245,158,11,0.14);
+      background: #fffbeb;
       border: 1px solid var(--warn);
-      color: #fde68a;
+      color: #92400e;
       padding: 12px;
       border-radius: 10px;
       font-size: 0.88rem;
       margin-bottom: 14px;
     }
     .alert.err {
-      background: rgba(239,68,68,0.14);
+      background: #fef2f2;
       border-color: var(--danger);
-      color: #fecaca;
+      color: #991b1b;
     }
     details summary { cursor: pointer; font-weight: 600; color: var(--text); user-select: none; }
     .jump-input {
@@ -202,6 +226,9 @@
       text-align: center;
       padding: 5px 6px !important;
     }
+    body.dark .expl { background: rgba(59,130,246,0.12); }
+    body.dark .alert { background: rgba(245,158,11,0.14); color: #fde68a; }
+    body.dark .alert.err { background: rgba(239,68,68,0.14); color: #fecaca; }
   </style>
 </head>
 <body>
@@ -214,6 +241,7 @@
       <div class="row">
         <button id="modeQuizBtn" class="active">โหมดทำข้อสอบ</button>
         <button id="modeStudyBtn">โหมดอ่านเฉลย</button>
+        <button id="themeToggleBtn" class="btn-ghost" title="สลับโหมดสว่าง/มืด">🌙 โหมดมืด</button>
         <label class="import-lbl">
           นำเข้า JSON
           <input type="file" id="fileInput" accept=".json,application/json" class="hidden" />
@@ -255,7 +283,7 @@
         <div class="row">
           <button id="resetProgressBtn" class="btn-ghost small-btn">ล้างคำตอบที่ทำแล้ว</button>
           <button id="reloadBtn" class="btn-ghost small-btn">โหลดไฟล์ใหม่</button>
-          <button id="retryWrongBtn" class="btn-ghost small-btn hidden" style="border-color:var(--warn);color:#fcd34d;">ทำเฉพาะข้อที่ผิด</button>
+          <button id="retryWrongBtn" class="btn-ghost small-btn hidden" style="border-color:var(--warn);color:#b45309;">ทำเฉพาะข้อที่ผิด</button>
         </div>
       </div>
     </div>
@@ -285,6 +313,21 @@
 
         <div class="q-stem" id="qStem"></div>
         <div class="options" id="qOptions"></div>
+        <div class="expl hidden" id="qExpl"></div>
+
+        <div class="nav-bar">
+          <button id="prevBtn">← ก่อนหน้า</button>
+          <div class="row" style="gap:6px;">
+            <span class="status" id="qCounter">1 / 1</span>
+            <input type="text" id="jumpInput" class="jump-input" placeholder="ไปข้อ..." />
+          </div>
+          <button id="nextBtn" class="btn-primary">ถัดไป →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>window.EMBEDDED_QUESTIONS = [{"id":1,"question":"20. A 50-year-old man does moderate intensity aerobic exercise for 30 minutes every day. Which of the following response is the effect of this exercise?","options":["Increase glucose oxidation","Increase insulin secretion","Increase lean body mass","Increase fat body mass","Decrease cardiac output"],"answer":0,"answerLetter":"A","explanation":"Moderate intensity aerobic exercise กระตุ้นให้กล้ามเนื้อใช้ Glucose และ Fatty acid ผ่านกระบวนการ Oxidative phosphorylation (Glucose oxidation) อย่างมีประสิทธิภาพ","tag":"MBN_51MCQ3","source":"real","year":"MBN 51","lecture":"L22-23 Integration of Metabolism"},{"id":2,"question":"20. A patient presents with neuroglycopenic symptoms (e.g., confusion, ataxia) and a history of chronic alcohol consumption. Deficiency of which enzyme is most likely contributing to these symptoms?","options":["Thiamine pyrophosphokinase","Transketolase","Aldolase B","Malate dehydrogenase","Glycogen phosphorylase"],"answer":1,"answerLetter":"B","explanation":"Transketolase เป็นเอนไซม์ใน Pentose Phosphate Pathway ที่ต้องใช้ Thiamine (B1) เป็น Coenzyme ผู้ป่วยติดเหล้ามักขาด B1 ทำให้เอนไซม์นี้ทำงานบกพร่อง เกิด Wernicke-Korsakoff syndrome","tag":"MBN_51MCQ2","source":"real","year":"MBN 51","lecture":"L20-21 Liver Function & Blood Chemistry"},{"id":3,"question":"20. A patient with a history of alcoholism develops Wernicke's encephalopathy. What is the critical treatment?","options":["High-dose vitamin B6","High-dose vitamin C","Intravenous thiamine","Intravenous folate","Intravenous iron"],"answer":2,"answerLetter":"C","explanation":"Wernicke's encephalopathy เป็นภาวะฉุกเฉินจากการขาด B1 ต้องรีบให้ Thiamine เข้าเส้นเลือด (IV) ทันที","tag":"MBN2_by AI_Nutrition by AI","source":"ai","year":"AI Generated","lecture":"L15-16 Food and Nutrients"},{"id":4,"question":"20. Ezetimibe, another cholesterol-lowering drug, has a different mechanism of action. How does it work?","options":["Inhibits HMG-CoA reductase","Inhibits cholesterol absorption in the small intestine","Increases bile acid excretion","Binds to dietary cholesterol","Reduces cholesterol synthesis in the liver"],"answer":1,"answerLetter":"B","explanation":"Ezetimibe ยับยั้งโปรตีนขนส่ง NPC1L1 ที่ผนังลำไส้เล็ก ทำให้ดูดซึม Cholesterol จากอาหารไม่ได้","tag":"MBN2_by AI_Digestion and Absorption by AI","source":"ai","year":"AI Generated","lecture":"L17-18 Digestion, Absorption & Transport"},{"id":5,"question":"20. How does the Warburg effect benefit cancer cells?","options":["Maximizes ATP production","Promotes differentiation","Increases oxidative phosphorylation","Provides intermediates for biosynthesis","Enhances DNA repair"],"answer":3,"answerLetter":"D","explanation":"Warburg Effect แม้จะผลิต ATP ได้น้อย แต่ให้ Carbon intermediates (เช่น Ribose, Acetyl-CoA, Amino acids) ที่จำเป็นสำหรับการสร้างเซลล์ใหม่ (Biosynthesis) ของเซลล์มะเร็ง","tag":"MBN2_by AI_Carbohydrate metabolism by AI","source":"ai","year":"AI Generated","lecture":"L3-4 Glycolysis, Fructose & Galactose"},{"id":6,"question":"20. In which cellular compartment does the majority of heme synthesis occur?","options":["Cytosol","Mitochondria","Nucleus","Peroxisome","Smooth endoplasmic reticulum"],"answer":1,"answerLetter":"B","explanation":"การสังเคราะห์ Heme เริ่มต้น (ALA synthase) และสิ้นสุด (Ferrochelatase) ใน Mitochondria ส่วนขั้นตอนตรงกลางเกิดใน Cytosol","tag":"MBN2_by AI_Liver function by AI","source":"ai","year":"AI Generated","lecture":"L20-21 Liver Function & Blood Chemistry"},{"id":7,"question":"20. Secretin is a hormone secreted by the cells of the duodenum. What is the function of secretin in food digestion?","options":["Increase acid secretion","Increase bicarbonate secretion","Increase gastric emptying","Increase secretion of pancreatic enzymes","Increase contraction of gallbladder"],"answer":1,"answerLetter":"B","explanation":"Secretin ถูกกระตุ้นโดยกรด (Acid) ใน Duodenum หน้าที่หลักคือกระตุ้นตับอ่อนให้หลั่ง Bicarbonate เพื่อมาสะเทินกรด","tag":"MBN_50MCQ3","source":"real","year":"MBN 50","lecture":"L17-18 Digestion, Absorption & Transport"},{"id":8,"question":"20. What condition does the subject need before BMR measurements?","options":["No food intake for 12 hours at least","No food intake for 4 hours at least","Sleep for 4 hours at least","The temperature is between 30 - 37 C","Active physical activity"],"answer":0,"answerLetter":"A","explanation":"การวัด Basal Metabolic Rate (BMR) ต้องทำในสภาวะพักผ่อนสมบูรณ์ (Post-absorptive state) เพื่อไม่ให้มีผลของ Thermic effect of food รบกวน ดังนั้นผู้ทดสอบต้องงดอาหารมาแล้วอย่างน้อย 12 ชั่วโมง","tag":"MBN_51MCQ4","source":"real","year":"MBN 51","lecture":"L14 Energy Expenditure"},{"id":9,"question":"20. Which enzyme is deficient in von Gierke's disease (Glycogen Storage Disease Type I)?","options":["Glucose-6-phosphatase","Glycogen phosphorylase","Debranching enzyme","Lysosomal alpha-glucosidase","Branching enzyme"],"answer":0,"answerLetter":"A","explanation":"Von Gierke's disease (Type I GSD) ขาด Glucose-6-phosphatase ทำให้ตับไม่สามารถปล่อย Glucose สู่กระแสเลือดได้ (Glycogenolysis และ Gluconeogenesis ติดขัดที่ขั้นตอนสุดท้าย)","tag":"MBN_49MCQ2","source":"real","year":"MBN 49","lecture":"L6 Glycogen Metabolism"},{"id":10,"question":"20. Which hormone plays a key role in stimulating the 'browning' of white adipose tissue?","options":["Insulin","Glucagon","Epinephrine","Cortisol","Irisin"],"answer":4,"answerLetter":"E","explanation":"Irisin เป็นฮอร์โมนจากกล้ามเนื้อ (Myokine) ที่กระตุ้นไขมันขาว (White fat) ให้เปลี่ยนคุณสมบัติคล้ายไขมันน้ำตาล (Browning) เพื่อช่วยเผาผลาญพลังงาน","tag":"MBN2_by AI_Integration of metabolism by AI","source":"ai","year":"AI Generated","lecture":"L22-23 Integration of Metabolism"},{"id":11,"question":"20. Which is correct regarding the long-term effects of sit-ups and marathon running?","options":["Insulin Sensitivity","Cardiac Contractile","Muscle Mass","Lactate Threshold","Mitochondrial Density"],"answer":4,"answerLetter":"E","explanation":"Endurance training (Marathon) กระตุ้น Mitochondrial biogenesis (เพิ่มความหนาแน่นของ Mitochondria) ทำให้กล้ามเนื้อใช้ออกซิเจนได้ดีขึ้น","tag":"MBN_49MCQ3","source":"real","year":"MBN 49","lecture":"L22-23 Integration of Metabolism"},{"id":12,"question":"20. Which of the following conditions is a cause of bilirubinuria?","options":["Sickle cell anemia","Thalassemia","Neonatal jaundice","Blood group incompatibility","Bile duct obstruction from gallstone"],"answer":4,"answerLetter":"E","explanation":"Bile duct obstruction (นิ่วอุดตันท่อน้ำดี) ทำให้ Conjugated Bilirubin (Direct) ไหลลงลำไส้ไม่ได้ จึงย้อนกลับเข้ากระแสเลือด Conjugated Bilirubin ละลายน้ำได้ จึงถูกกรองผ่านไตออกมาในปัสสาวะ (Bilirubinuria) ทำให้ปัสสาวะสีเข้ม","tag":"MBN2_52FMT","source":"real","year":"MBN2 52FMT","lecture":"L20-21 Heme & Bilirubin Metabolism"},{"id":13,"question":"20. Which of the following conditions would lead to an INCREASE in urea cycle activity?","options":["Low protein diet","High carbohydrate diet","Starvation","High protein diet","Vitamin B6 deficiency"],"answer":3,"answerLetter":"D","explanation":"High protein diet ทำให้มีกรดอะมิโนส่วนเกินเยอะ ร่างกายต้องกำจัดหมู่ Nitrogen ทิ้ง จึงต้องเร่งกระบวนการ Urea cycle ให้ทำงานมากขึ้น","tag":"MBN2_by AI_Amino acid metabolism by AI","source":"ai","year":"AI Generated","lecture":"L10-11 Amino Acid & Urea Cycle"},{"id":14,"question":"20. Which statement BEST explains why individuals with Lesch-Nyhan syndrome exhibit hyperuricemia?","options":["They have increased activity of xanthine oxidase.","They have decreased excretion of uric acid by the kidneys.","They overproduce purine nucleotides due to impaired salvage pathway feedback inhibition.","They have increased dietary intake of purines.","They have a defect in pyrimidine catabolism."],"answer":2,"answerLetter":"C","explanation":"Lesch-Nyhan ขาด HGPRT ทำให้ Purine bases (Guanine/Hypoxanthine) นำกลับมาใช้ไม่ได้ จึงต้องสลายทิ้งเป็น Uric acid และ PRPP ที่คั่งก็ไปกระตุ้นการสร้าง Purine ใหม่มาถมเพิ่มอีก Uric acid จึงสูงมหาศาล","tag":"MBN2_by AI_Nucleotide metabolism by AI","source":"ai","year":"AI Generated","lecture":"L12-13 Nucleotide Metabolism"},{"id":15,"question":"20. Which type of lipid is transported by HDL in reverse cholesterol transport?", <div class="options" id="qOptions"></div>
         <div class="expl hidden" id="qExpl"></div>
 
         <div class="nav-bar">
