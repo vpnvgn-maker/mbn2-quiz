@@ -227,3 +227,7 @@ for block in re.split(r"\n(?=\d{1,3}\.\s+)", "\n" + q_text):
 
     is_ai = any(x in tag for x in ["by AI", "by Al", "AI_", "Al_"])
     source = "ai" if is_ai else "real"
+with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
+    json.dump(questions, f, ensure_ascii=False, indent=2)
+
+print(f"Done! Converted {len(questions)} questions -> {OUTPUT_PATH}")
