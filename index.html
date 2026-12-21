@@ -12,7 +12,6 @@
       --text: #f8fafc;
       --muted: #94a3b8;
       --primary: #3b82f6;
-      --primary-hover: #2563eb;
       --real: #10b981;
       --ai: #a855f7;
       --danger: #ef4444;
@@ -23,7 +22,8 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Thai", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", "Noto Sans Thai", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.55;
@@ -68,7 +68,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    button, select, input[type="text"] {
+    button, input[type="text"] {
       font-family: inherit;
       font-size: 0.9rem;
       border-radius: 8px;
@@ -83,15 +83,22 @@
       width: 100%;
       background: var(--bg);
     }
-    button:hover { filter: brightness(1.1); }
+    button:hover:not(:disabled) { filter: brightness(1.1); }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
     button.active {
       background: var(--primary);
       border-color: var(--primary);
       color: #fff;
       font-weight: 600;
     }
-    button.src-real.active { background: var(--real); border-color: var(--real); }
-    button.src-ai.active { background: var(--ai); border-color: var(--ai); }
+    button.src-real.active {
+      background: var(--real);
+      border-color: var(--real);
+    }
+    button.src-ai.active {
+      background: var(--ai);
+      border-color: var(--ai);
+    }
     .btn-primary {
       background: var(--primary);
       border-color: var(--primary);
@@ -101,6 +108,14 @@
     .btn-ghost {
       background: transparent;
       border: 1px solid var(--border);
+    }
+    .import-lbl {
+      padding: 7px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      display: inline-block;
     }
     .chip-grid {
       display: flex;
@@ -125,7 +140,7 @@
       color: #fff;
     }
     .chip .cnt {
-      background: rgba(255,255,255,0.14);
+      background: rgba(255, 255, 255, 0.14);
       padding: 1px 6px;
       border-radius: 999px;
       font-size: 0.72rem;
@@ -159,16 +174,20 @@
       border-radius: 999px;
       font-weight: 600;
     }
-    .b-real { background: rgba(16,185,129,0.18); color: #6ee7b7; }
-    .b-ai { background: rgba(168,85,247,0.2); color: #d8b4fe; }
-    .b-year { background: rgba(59,130,246,0.18); color: #93c5fd; }
-    .b-lec { background: rgba(245,158,11,0.16); color: #fcd34d; }
+    .b-real { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; }
+    .b-ai { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; }
+    .b-year { background: rgba(59, 130, 246, 0.18); color: #93c5fd; }
+    .b-lec { background: rgba(245, 158, 11, 0.16); color: #fcd34d; }
     .q-stem {
       font-size: 1.02rem;
       margin-bottom: 14px;
       font-weight: 500;
     }
-    .options { display: flex; flex-direction: column; gap: 8px; }
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
     .opt {
       display: flex;
       gap: 10px;
@@ -185,12 +204,12 @@
     }
     .opt:hover:not(:disabled) { border-color: var(--primary); }
     .opt.correct {
-      background: rgba(16,185,129,0.18);
+      background: rgba(16, 185, 129, 0.18);
       border-color: var(--real);
       color: #d1fae5;
     }
     .opt.wrong {
-      background: rgba(239,68,68,0.18);
+      background: rgba(239, 68, 68, 0.18);
       border-color: var(--danger);
       color: #fee2e2;
     }
@@ -203,10 +222,452 @@
       margin-top: 12px;
       padding: 12px;
       border-radius: 10px;
-      background: rgba(59,130,246,0.1);
+      background: rgba(59, 130, 246, 0.1);
       border-left: 3px solid var(--primary);
       font-size: 0.9rem;
     }
     .nav-bar {
       display: flex;
       justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .hidden { display: none !important; }
+    .status {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .error-box {
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid var(--danger);
+      color: #fecaca;
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+    details summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--text);
+      user-select: none;
+    }
+    .small-btn {
+      font-size: 0.78rem;
+      padding: 4px 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>MBN2 Quiz Master</h1>
+        <div class="subtitle" id="loadStatus">
+          กำลังโหลดข้อสอบจาก mbn2_questions.json...
+        </div>
+      </div>
+      <div class="row">
+        <button id="modeQuizBtn" class="active">โหมดทำข้อสอบ</button>
+        <button id="modeStudyBtn">โหมดอ่านเฉลย</button>
+        <label class="import-lbl">
+          นำเข้า JSON
+          <input type="file" id="fileInput" accept=".json" class="hidden" />
+        </label>
+      </div>
+    </header>
+
+    <div id="errorBox" class="error-box hidden"></div>
+
+    <div class="card">
+      <div class="section-label" style="margin-top:0;">
+        <span>แหล่งที่มาของข้อสอบ (Source)</span>
+        <span id="filteredCountLabel">0 ข้อ</span>
+      </div>
+      <div class="row">
+        <button class="src-btn active" data-src="all">
+          ผสมทั้งหมด (Real + AI)
+        </button>
+        <button class="src-btn src-real" data-src="real">
+          เฉพาะข้อสอบจริง
+        </button>
+        <button class="src-btn src-ai" data-src="ai">
+          เฉพาะข้อสอบ AI
+        </button>
+        <button id="bookmarkFilterBtn" class="btn-ghost">
+          ★ เฉพาะที่บุ๊กมาร์ก
+        </button>
+        <button id="shuffleBtn" class="btn-ghost">สลับข้อ</button>
+      </div>
+
+      <div class="section-label">
+        <span>ปี / ชุดข้อสอบ (Year)</span>
+      </div>
+      <div class="chip-grid" id="yearChips"></div>
+
+      <div class="section-label">
+        <span>ค้นหาคำสำคัญ</span>
+      </div>
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="เช่น acetaminophen, CYP2E1, bilirubin..."
+      />
+
+      <details style="margin-top:12px;" open>
+        <summary>หัวข้อ Lecture (L1–L23)</summary>
+        <div class="row" style="margin:8px 0;">
+          <button id="selectAllLec" class="btn-ghost small-btn">
+            เลือกทั้งหมด
+          </button>
+          <button id="clearLec" class="btn-ghost small-btn">
+            ล้างตัวเลือก
+          </button>
+        </div>
+        <div class="chip-grid" id="lecChips"></div>
+      </details>
+
+      <div class="row" style="margin-top:14px;justify-content:space-between;">
+        <div class="row">
+          <button id="resetProgressBtn" class="btn-ghost small-btn">
+            ล้างคำตอบที่ทำแล้ว
+          </button>
+          <button
+            id="retryWrongBtn"
+            class="btn-ghost small-btn hidden"
+            style="border-color:var(--warn);color:#fcd34d;"
+          >
+            ทำเฉพาะข้อที่ผิด
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats-bar">
+      <div class="stat">
+        <div class="stat-val" id="statTotal">0</div>
+        <div class="stat-lbl">ข้อที่กรองได้</div>
+      </div>
+      <div class="stat">
+        <div class="stat-val" id="statAnswered">0</div>
+        <div class="stat-lbl">ตอบแล้ว</div>
+      </div>
+      <div class="stat">
+        <div class="stat-val" style="color:var(--real);" id="statCorrect">0</div>
+        <div class="stat-lbl">ตอบถูก</div>
+      </div>
+      <div class="stat">
+        <div class="stat-val" style="color:var(--danger);" id="statWrong">0</div>
+        <div class="stat-lbl">ตอบผิด</div>
+      </div>
+      <div class="stat">
+        <div class="stat-val" id="statAcc">0%</div>
+        <div class="stat-lbl">ความแม่นยำ</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div id="emptyState" class="status" style="text-align:center;padding:24px;">
+        ไม่พบข้อสอบที่ตรงกับตัวกรอง
+      </div>
+      <div id="questionBox" class="hidden">
+        <div class="q-header">
+          <div class="row">
+            <strong id="qNumber">ข้อที่ 1</strong>
+            <span class="badge" id="qSourceBadge"></span>
+            <span class="badge b-year" id="qYearBadge"></span>
+            <span class="badge b-lec" id="qLecBadge"></span>
+          </div>
+          <button id="bookmarkBtn" class="btn-ghost small-btn">
+            ☆ บุ๊กมาร์ก
+          </button>
+        </div>
+
+        <div class="q-stem" id="qStem"></div>
+        <div class="options" id="qOptions"></div>
+        <div class="expl hidden" id="qExpl"></div>
+
+        <div class="nav-bar">
+          <button id="prevBtn">← ข้อก่อนหน้า</button>
+          <span class="status" id="qCounter">1 / 1</span>
+          <button id="nextBtn" class="btn-primary">ข้อถัดไป →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const LETTERS = ["A", "B", "C", "D", "E"];
+    const STORE_KEY = "mbn2_quiz_state_v1";
+
+    let allQuestions = [];
+    let filtered = [];
+    let currentIndex = 0;
+
+    let state = {
+      mode: "quiz",
+      source: "all",
+      selectedYears: new Set(),
+      selectedLecs: new Set(),
+      onlyBookmarks: false,
+      onlyWrong: false,
+      shuffled: false,
+      search: "",
+      answers: {},
+      bookmarks: {}
+    };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
+      if (saved.answers) state.answers = saved.answers;
+      if (saved.bookmarks) state.bookmarks = saved.bookmarks;
+    } catch (_) {}
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORE_KEY, JSON.stringify({
+          answers: state.answers,
+          bookmarks: state.bookmarks
+        }));
+      } catch (_) {}
+    }
+
+    async function loadDefaultJSON() {
+      const statusEl = document.getElementById("loadStatus");
+      const errEl = document.getElementById("errorBox");
+      try {
+        const res = await fetch("./mbn2_questions.json", {
+          cache: "no-store"
+        });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        initData(data, "โหลดสำเร็จ " + data.length + " ข้อ");
+        errEl.classList.add("hidden");
+      } catch (e) {
+        statusEl.textContent = "ยังไม่ได้โหลดข้อมูลข้อสอบ";
+        errEl.textContent =
+          "ไม่พบไฟล์ mbn2_questions.json สามารถกด 'นำเข้า JSON' มุมขวาบนได้ครับ";
+        errEl.classList.remove("hidden");
+      }
+    }
+
+    function initData(data, msg) {
+      allQuestions = Array.isArray(data) ? data : [];
+      document.getElementById("loadStatus").textContent = msg;
+      renderFilterChips();
+      applyFilters();
+    }
+
+    function getUniqueYears() {
+      const counts = {};
+      allQuestions.forEach(function (q) {
+        const y = q.year || "Other";
+        counts[y] = (counts[y] || 0) + 1;
+      });
+      const order = [
+        "MBN 49",
+        "MBN 50",
+        "MBN 51",
+        "MBN2 52FMT",
+        "AI Generated",
+        "Other"
+      ];
+      return Object.keys(counts)
+        .sort(function (a, b) {
+          const ia = order.indexOf(a);
+          const ib = order.indexOf(b);
+          return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+        })
+        .map(function (k) {
+          return { name: k, count: counts[k] };
+        });
+    }
+
+    function getUniqueLecs() {
+      const counts = {};
+      allQuestions.forEach(function (q) {
+        const l = q.lecture || "Other / Unclassified";
+        counts[l] = (counts[l] || 0) + 1;
+      });
+      return Object.keys(counts)
+        .sort(function (a, b) {
+          const ma = a.match(/L(\d+)/);
+          const mb = b.match(/L(\d+)/);
+          const na = ma ? parseInt(ma[1], 10) : 99;
+          const nb = mb ? parseInt(mb[1], 10) : 99;
+          return na !== nb ? na - nb : a.localeCompare(b);
+        })
+        .map(function (k) {
+          return { name: k, count: counts[k] };
+        });
+    }
+
+    function renderFilterChips() {
+      const yearBox = document.getElementById("yearChips");
+      yearBox.innerHTML = "";
+      getUniqueYears().forEach(function (item) {
+        const btn = document.createElement("button");
+        btn.className = "chip" +
+          (state.selectedYears.has(item.name) ? " active" : "");
+        btn.innerHTML = item.name +
+          ' <span class="cnt">' + item.count + "</span>";
+        btn.onclick = function () {
+          if (state.selectedYears.has(item.name)) {
+            state.selectedYears.delete(item.name);
+          } else {
+            state.selectedYears.add(item.name);
+          }
+          renderFilterChips();
+          applyFilters();
+        };
+        yearBox.appendChild(btn);
+      });
+
+      const lecBox = document.getElementById("lecChips");
+      lecBox.innerHTML = "";
+      getUniqueLecs().forEach(function (item) {
+        const btn = document.createElement("button");
+        btn.className = "chip" +
+          (state.selectedLecs.has(item.name) ? " active" : "");
+        btn.innerHTML = item.name +
+          ' <span class="cnt">' + item.count + "</span>";
+        btn.onclick = function () {
+          if (state.selectedLecs.has(item.name)) {
+            state.selectedLecs.delete(item.name);
+          } else {
+            state.selectedLecs.add(item.name);
+          }
+          renderFilterChips();
+          applyFilters();
+        };
+        lecBox.appendChild(btn);
+      });
+    }
+
+    function applyFilters() {
+      const kw = state.search.trim().toLowerCase();
+      filtered = allQuestions.filter(function (q) {
+        if (state.source !== "all" && q.source !== state.source) {
+          return false;
+        }
+        const y = q.year || "Other";
+        if (state.selectedYears.size > 0 && !state.selectedYears.has(y)) {
+          return false;
+        }
+        const l = q.lecture || "Other / Unclassified";
+        if (state.selectedLecs.size > 0 && !state.selectedLecs.has(l)) {
+          return false;
+        }
+        if (state.onlyBookmarks && !state.bookmarks[q.id]) {
+          return false;
+        }
+        if (state.onlyWrong) {
+          const picked = state.answers[q.id];
+          if (picked === undefined || picked === q.answer) return false;
+        }
+        if (kw) {
+          const blob = [
+            q.question || "",
+            (q.options || []).join(" "),
+            q.tag || "",
+            q.explanation || ""
+          ].join(" ").toLowerCase();
+          if (!blob.includes(kw)) return false;
+        }
+        return true;
+      });
+
+      if (state.shuffled) {
+        filtered = filtered.slice().sort(function () {
+          return Math.random() - 0.5;
+        });
+      }
+
+      currentIndex = 0;
+      document.getElementById("filteredCountLabel").textContent =
+        filtered.length + " ข้อ";
+      updateStats();
+      renderQuestion();
+    }
+
+    function updateStats() {
+      let answered = 0;
+      let correct = 0;
+      let wrong = 0;
+      filtered.forEach(function (q) {
+        const picked = state.answers[q.id];
+        if (picked !== undefined) {
+          answered++;
+          if (picked === q.answer) correct++;
+          else wrong++;
+        }
+      });
+      document.getElementById("statTotal").textContent = filtered.length;
+      document.getElementById("statAnswered").textContent = answered;
+      document.getElementById("statCorrect").textContent = correct;
+      document.getElementById("statWrong").textContent = wrong;
+      document.getElementById("statAcc").textContent = answered
+        ? Math.round((correct / answered) * 100) + "%"
+        : "0%";
+      const retryBtn = document.getElementById("retryWrongBtn");
+      retryBtn.classList.toggle("hidden", wrong === 0 && !state.onlyWrong);
+      retryBtn.textContent = state.onlyWrong
+        ? "แสดงทุกข้อกลับมา"
+        : "ทำเฉพาะข้อที่ผิด (" + wrong + ")";
+    }
+
+    function renderQuestion() {
+      const empty = document.getElementById("emptyState");
+      const box = document.getElementById("questionBox");
+      if (filtered.length === 0) {
+        empty.classList.remove("hidden");
+        box.classList.add("hidden");
+        return;
+      }
+      empty.classList.add("hidden");
+      box.classList.remove("hidden");
+
+      const q = filtered[currentIndex];
+      const picked = state.answers[q.id];
+      const showAnswer = state.mode === "study" || picked !== undefined;
+
+      document.getElementById("qNumber").textContent = "ข้อ " + q.id;
+      const srcBadge = document.getElementById("qSourceBadge");
+      srcBadge.textContent = q.source === "ai" ? "AI" : "ข้อสอบจริง";
+      srcBadge.className = "badge " + (q.source === "ai" ? "b-ai" : "b-real");
+
+      document.getElementById("qYearBadge").textContent = q.year || "Other";
+      document.getElementById("qLecBadge").textContent = q.lecture || "Other";
+      document.getElementById("qStem").textContent = q.question || "";
+
+      const bmBtn = document.getElementById("bookmarkBtn");
+      const isBm = Boolean(state.bookmarks[q.id]);
+      bmBtn.textContent = isBm ? "★ บุ๊กมาร์กแล้ว" : "☆ บุ๊กมาร์ก";
+      bmBtn.onclick = function () {
+        if (state.bookmarks[q.id]) delete state.bookmarks[q.id];
+        else state.bookmarks[q.id] = true;
+        saveState();
+        renderQuestion();
+      };
+
+      const optsEl = document.getElementById("qOptions");
+      optsEl.innerHTML = "";
+      (q.options || []).forEach(function (text, idx) {
+        const btn = document.createElement("button");
+        btn.className = "opt";
+        if (showAnswer) {
+          if (idx === q.answer) btn.classList.add("correct");
+          else if (idx === picked && picked !== q.answer) {
+            btn.classList.add("wrong");
+          }
+        }
+        const ltr = document.createElement("span");
+        ltr.className = "opt-letter";
+        ltr.textContent = LETTERS[idx] + ".";
+        const txt = document.createElement("span");
+        txt.textContent = text;
+        btn.appendChild(ltr);
+        btn.appendChild(txt);
+        btn.disabled = state.mode === "quiz" && picked !== undefined;
+        btn.onclick = fun
