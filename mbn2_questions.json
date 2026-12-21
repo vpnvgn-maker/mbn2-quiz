@@ -15,7 +15,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 2,
@@ -69,7 +69,7 @@
     "tag": "MBN2_by AI_Digestion and Absorption by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 5,
@@ -303,7 +303,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L7-8 Lipid Metabolism"
   },
   {
     "id": 18,
@@ -339,7 +339,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "Other / Connective Tissue & Misc"
   },
   {
     "id": 20,
@@ -357,7 +357,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 21,
@@ -393,7 +393,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L7-8 Lipid Metabolism"
   },
   {
     "id": 23,
@@ -429,7 +429,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 25,
@@ -519,7 +519,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 30,
@@ -555,7 +555,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 32,
@@ -609,7 +609,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L5 Gluconeogenesis"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 35,
@@ -753,7 +753,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "Other / Unclassified"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 43,
@@ -843,7 +843,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 48,
@@ -915,7 +915,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L5 Gluconeogenesis"
   },
   {
     "id": 52,
@@ -1041,7 +1041,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L22-23 Integration of Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 59,
@@ -1077,7 +1077,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 61,
@@ -1095,7 +1095,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 62,
@@ -1149,7 +1149,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L7-8 Lipid Metabolism"
   },
   {
     "id": 65,
@@ -1203,7 +1203,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L2 Pyruvate Oxidation & TCA cycle"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 68,
@@ -1221,7 +1221,7 @@
     "tag": "MBN2_by AI_Nucleotide metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 69,
@@ -1311,7 +1311,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L22-23 Integration of Metabolism"
+    "lecture": "L6 Glycogen Metabolism"
   },
   {
     "id": 74,
@@ -1419,7 +1419,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L5 Gluconeogenesis"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 80,
@@ -1509,7 +1509,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 85,
@@ -1545,7 +1545,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 87,
@@ -1581,7 +1581,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 89,
@@ -1689,7 +1689,7 @@
     "tag": "MBN2_by AI_Liver function by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 95,
@@ -1725,7 +1725,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L5 Gluconeogenesis"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 97,
@@ -1815,7 +1815,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 102,
@@ -1833,7 +1833,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L14 Energy Expenditure"
   },
   {
     "id": 103,
@@ -1887,7 +1887,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 106,
@@ -1959,7 +1959,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 110,
@@ -1977,7 +1977,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "L15-16 Food and Nutrients"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 111,
@@ -1995,7 +1995,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 112,
@@ -2031,7 +2031,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 114,
@@ -2049,7 +2049,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 115,
@@ -2103,7 +2103,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L7-8 Lipid Metabolism"
   },
   {
     "id": 118,
@@ -2175,7 +2175,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 122,
@@ -2193,7 +2193,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 123,
@@ -2211,7 +2211,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 124,
@@ -2229,7 +2229,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L5 Gluconeogenesis"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 125,
@@ -2247,7 +2247,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 126,
@@ -2301,7 +2301,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L22-23 Integration of Metabolism"
+    "lecture": "L19 Nutritional Assessment"
   },
   {
     "id": 129,
@@ -2337,7 +2337,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L14 Energy Expenditure"
   },
   {
     "id": 131,
@@ -2445,7 +2445,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 137,
@@ -2517,7 +2517,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 141,
@@ -2571,7 +2571,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 144,
@@ -2589,7 +2589,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 145,
@@ -2607,7 +2607,7 @@
     "tag": "MBN2_by AI_Nutrition by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 146,
@@ -2643,7 +2643,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 148,
@@ -2769,7 +2769,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 155,
@@ -2805,7 +2805,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L19 Nutritional Assessment"
   },
   {
     "id": 157,
@@ -2859,7 +2859,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L12-13 Nucleotide Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 160,
@@ -2877,7 +2877,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 161,
@@ -2931,7 +2931,7 @@
     "tag": "MBN2_by AI_Liver function by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 164,
@@ -2949,7 +2949,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Heme & Bilirubin Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 165,
@@ -2967,7 +2967,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L15-16 Food and Nutrients"
+    "lecture": "L20-21 Heme & Bilirubin Metabolism"
   },
   {
     "id": 166,
@@ -3057,7 +3057,7 @@
     "tag": "MBN2_by AI_Digestion and Absorption by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 171,
@@ -3147,7 +3147,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L10-11 Amino Acid & Urea Cycle"
   },
   {
     "id": 176,
@@ -3183,7 +3183,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 178,
@@ -3201,7 +3201,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 179,
@@ -3237,7 +3237,7 @@
     "tag": "MBN2_by AI_Liver function by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 181,
@@ -3381,7 +3381,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L14 Energy Expenditure"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 189,
@@ -3471,7 +3471,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 194,
@@ -3561,7 +3561,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 199,
@@ -3615,7 +3615,7 @@
     "tag": "MBN2_by AI_Nucleotide metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 202,
@@ -3669,7 +3669,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L5 Gluconeogenesis"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 205,
@@ -3705,7 +3705,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Heme & Bilirubin Metabolism"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 207,
@@ -3723,7 +3723,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 208,
@@ -3831,7 +3831,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 214,
@@ -3903,7 +3903,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L10-11 Amino Acid & Urea Cycle"
   },
   {
     "id": 218,
@@ -3957,7 +3957,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "L12-13 Nucleotide Metabolism"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 221,
@@ -3975,7 +3975,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 222,
@@ -4011,7 +4011,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 224,
@@ -4029,7 +4029,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 225,
@@ -4119,7 +4119,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 230,
@@ -4137,7 +4137,7 @@
     "tag": "MBN2_by AI_Nutrition by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 231,
@@ -4173,7 +4173,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 233,
@@ -4191,7 +4191,7 @@
     "tag": "MBN2_by AI_Digestion and Absorption by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 234,
@@ -4281,7 +4281,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "Other / Unclassified"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 239,
@@ -4299,7 +4299,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L10-11 Amino Acid & Urea Cycle"
   },
   {
     "id": 240,
@@ -4335,7 +4335,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L10-11 Amino Acid & Urea Cycle"
+    "lecture": "L20-21 Heme & Bilirubin Metabolism"
   },
   {
     "id": 242,
@@ -4389,7 +4389,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L10-11 Amino Acid & Urea Cycle"
   },
   {
     "id": 245,
@@ -4425,7 +4425,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 247,
@@ -4461,7 +4461,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 249,
@@ -4479,7 +4479,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 250,
@@ -4587,7 +4587,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 256,
@@ -4659,7 +4659,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 260,
@@ -4677,7 +4677,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 261,
@@ -4695,7 +4695,7 @@
     "tag": "MBN2_by AI_Digestion and Absorption by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L15-16 Food and Nutrients"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 262,
@@ -4839,7 +4839,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 270,
@@ -4947,7 +4947,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 276,
@@ -4965,7 +4965,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L2 Pyruvate Oxidation & TCA cycle"
   },
   {
     "id": 277,
@@ -5001,7 +5001,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 279,
@@ -5037,7 +5037,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "Other / Unclassified"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 281,
@@ -5055,7 +5055,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L5 Gluconeogenesis"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 282,
@@ -5217,7 +5217,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L20-21 Heme & Bilirubin Metabolism"
   },
   {
     "id": 291,
@@ -5253,7 +5253,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 293,
@@ -5271,7 +5271,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L7-8 Lipid Metabolism"
   },
   {
     "id": 294,
@@ -5289,7 +5289,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 295,
@@ -5307,7 +5307,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 296,
@@ -5415,7 +5415,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L22-23 Integration of Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 302,
@@ -5505,7 +5505,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L15-16 Food and Nutrients"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 307,
@@ -5631,7 +5631,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 314,
@@ -5649,7 +5649,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 315,
@@ -5685,7 +5685,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L14 Energy Expenditure"
   },
   {
     "id": 317,
@@ -5829,7 +5829,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 325,
@@ -5883,7 +5883,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L20-21 Heme & Bilirubin Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 328,
@@ -5919,7 +5919,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 330,
@@ -5955,7 +5955,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 332,
@@ -5991,7 +5991,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 334,
@@ -6009,7 +6009,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 335,
@@ -6027,7 +6027,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 336,
@@ -6045,7 +6045,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 337,
@@ -6243,7 +6243,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L14 Energy Expenditure"
   },
   {
     "id": 348,
@@ -6261,7 +6261,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 349,
@@ -6315,7 +6315,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L20-21 Heme & Bilirubin Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 352,
@@ -6477,7 +6477,7 @@
     "tag": "MBN2_by AI_Liver function by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 361,
@@ -6549,7 +6549,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 365,
@@ -6603,7 +6603,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 368,
@@ -6639,7 +6639,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "Other / Unclassified"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 370,
@@ -6675,7 +6675,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 372,
@@ -6711,7 +6711,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L22-23 Integration of Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 374,
@@ -6747,7 +6747,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L19 Nutritional Assessment"
   },
   {
     "id": 376,
@@ -6783,7 +6783,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 378,
@@ -6837,7 +6837,7 @@
     "tag": "MBN2_by AI_Digestion and Absorption by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L15-16 Food and Nutrients"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 381,
@@ -6963,7 +6963,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L19 Nutritional Assessment"
   },
   {
     "id": 388,
@@ -6999,7 +6999,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 390,
@@ -7017,7 +7017,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 391,
@@ -7053,7 +7053,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 393,
@@ -7071,7 +7071,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 394,
@@ -7107,7 +7107,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L19 Nutritional Assessment"
   },
   {
     "id": 396,
@@ -7143,7 +7143,7 @@
     "tag": "MBN2_by AI_Digestion and Absorption by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 398,
@@ -7323,7 +7323,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 408,
@@ -7341,7 +7341,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 409,
@@ -7359,7 +7359,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 410,
@@ -7395,7 +7395,7 @@
     "tag": "MBN2_by AI_Amino acid metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L10-11 Amino Acid & Urea Cycle"
   },
   {
     "id": 412,
@@ -7413,7 +7413,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L10-11 Amino Acid & Urea Cycle"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 413,
@@ -7431,7 +7431,7 @@
     "tag": "MBN2_by AI_Digestion and Absorption by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 414,
@@ -7449,7 +7449,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L10-11 Amino Acid & Urea Cycle"
   },
   {
     "id": 415,
@@ -7467,7 +7467,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 416,
@@ -7485,7 +7485,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L22-23 Integration of Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 417,
@@ -7503,7 +7503,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 418,
@@ -7539,7 +7539,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L10-11 Amino Acid & Urea Cycle"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 420,
@@ -7557,7 +7557,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 421,
@@ -7611,7 +7611,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L14 Energy Expenditure"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 424,
@@ -7629,7 +7629,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 425,
@@ -7737,7 +7737,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 431,
@@ -7755,7 +7755,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 432,
@@ -7827,7 +7827,7 @@
     "tag": "MBN2_by AI_Liver function by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 436,
@@ -7863,7 +7863,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L6 Glycogen Metabolism"
   },
   {
     "id": 438,
@@ -7881,7 +7881,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L10-11 Amino Acid & Urea Cycle"
   },
   {
     "id": 439,
@@ -7917,7 +7917,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L15-16 Food and Nutrients"
+    "lecture": "L20-21 Heme & Bilirubin Metabolism"
   },
   {
     "id": 441,
@@ -7935,7 +7935,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L14 Energy Expenditure"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 442,
@@ -7971,7 +7971,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L2 Pyruvate Oxidation & TCA cycle"
   },
   {
     "id": 444,
@@ -8043,7 +8043,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 448,
@@ -8079,7 +8079,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L14 Energy Expenditure"
+    "lecture": "L19 Nutritional Assessment"
   },
   {
     "id": 450,
@@ -8097,7 +8097,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 451,
@@ -8115,7 +8115,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L19 Nutritional Assessment"
   },
   {
     "id": 452,
@@ -8187,7 +8187,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 456,
@@ -8259,7 +8259,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 460,
@@ -8277,7 +8277,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 461,
@@ -8295,7 +8295,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 462,
@@ -8439,7 +8439,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 470,
@@ -8475,7 +8475,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 472,
@@ -8601,7 +8601,7 @@
     "tag": "MBN2_by AI_Digestion and Absorption by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 479,
@@ -8691,7 +8691,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 484,
@@ -8745,7 +8745,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 487,
@@ -8763,7 +8763,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L10-11 Amino Acid & Urea Cycle"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 488,
@@ -8781,7 +8781,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 489,
@@ -8835,7 +8835,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 492,
@@ -8871,7 +8871,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 494,
@@ -8889,7 +8889,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 495,
@@ -8907,7 +8907,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 496,
@@ -8925,7 +8925,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 497,
@@ -8961,7 +8961,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 499,
@@ -8997,7 +8997,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 501,
@@ -9015,7 +9015,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L14 Energy Expenditure"
   },
   {
     "id": 502,
@@ -9033,7 +9033,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 503,
@@ -9087,7 +9087,7 @@
     "tag": "MBN2_by AI_Nutrition by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 506,
@@ -9141,7 +9141,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 509,
@@ -9195,7 +9195,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 512,
@@ -9267,7 +9267,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 516,
@@ -9357,7 +9357,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 521,
@@ -9375,7 +9375,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L5 Gluconeogenesis"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 522,
@@ -9393,7 +9393,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L14 Energy Expenditure"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 523,
@@ -9429,7 +9429,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L5 Gluconeogenesis"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 525,
@@ -9483,7 +9483,7 @@
     "tag": "MBN2_by AI_Liver function by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 528,
@@ -9627,7 +9627,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 536,
@@ -9645,7 +9645,7 @@
     "tag": "MBN2_by AI_Amino acid metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L10-11 Amino Acid & Urea Cycle"
   },
   {
     "id": 537,
@@ -9663,7 +9663,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L22-23 Integration of Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 538,
@@ -9699,7 +9699,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 540,
@@ -9717,7 +9717,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 541,
@@ -9789,7 +9789,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L14 Energy Expenditure"
   },
   {
     "id": 545,
@@ -9897,7 +9897,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 551,
@@ -9933,7 +9933,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L5 Gluconeogenesis"
   },
   {
     "id": 553,
@@ -9969,7 +9969,7 @@
     "tag": "MBN2_by AI_Nucleotide metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 555,
@@ -10041,7 +10041,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L22-23 Integration of Metabolism"
+    "lecture": "L7-8 Lipid Metabolism"
   },
   {
     "id": 559,
@@ -10077,7 +10077,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 561,
@@ -10149,7 +10149,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 565,
@@ -10185,7 +10185,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L19 Nutritional Assessment"
   },
   {
     "id": 567,
@@ -10221,7 +10221,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 569,
@@ -10239,7 +10239,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 570,
@@ -10257,7 +10257,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 571,
@@ -10275,7 +10275,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L22-23 Integration of Metabolism"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 572,
@@ -10293,7 +10293,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L2 Pyruvate Oxidation & TCA cycle"
   },
   {
     "id": 573,
@@ -10383,7 +10383,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 578,
@@ -10401,7 +10401,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 579,
@@ -10419,7 +10419,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 580,
@@ -10455,7 +10455,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 582,
@@ -10509,7 +10509,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 585,
@@ -10545,7 +10545,7 @@
     "tag": "MBN2_by AI_Amino acid metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L10-11 Amino Acid & Urea Cycle"
   },
   {
     "id": 587,
@@ -10635,7 +10635,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 592,
@@ -10671,7 +10671,7 @@
     "tag": "MBN2_by AI_Digestion and Absorption by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 594,
@@ -10689,7 +10689,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 595,
@@ -10707,7 +10707,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L14 Energy Expenditure"
   },
   {
     "id": 596,
@@ -10833,7 +10833,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 603,
@@ -10905,7 +10905,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L14 Energy Expenditure"
   },
   {
     "id": 607,
@@ -10923,7 +10923,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 608,
@@ -10941,7 +10941,7 @@
     "tag": "MBN2_by AI_Digestion and Absorption by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 609,
@@ -10959,7 +10959,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 610,
@@ -11013,7 +11013,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L5 Gluconeogenesis"
   },
   {
     "id": 613,
@@ -11049,7 +11049,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L10-11 Amino Acid & Urea Cycle"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 615,
@@ -11139,7 +11139,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 620,
@@ -11193,7 +11193,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 623,
@@ -11211,7 +11211,7 @@
     "tag": "MBN2_by AI_Liver function by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 624,
@@ -11247,7 +11247,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "Other / Unclassified"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 626,
@@ -11301,7 +11301,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 629,
@@ -11391,7 +11391,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 634,
@@ -11445,7 +11445,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L7-8 Lipid Metabolism"
   },
   {
     "id": 637,
@@ -11481,7 +11481,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L15-16 Food and Nutrients"
+    "lecture": "L20-21 Heme & Bilirubin Metabolism"
   },
   {
     "id": 639,
@@ -11625,7 +11625,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 647,
@@ -11661,7 +11661,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 649,
@@ -11679,7 +11679,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 650,
@@ -11805,7 +11805,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "Other / Unclassified"
+    "lecture": "L14 Energy Expenditure"
   },
   {
     "id": 657,
@@ -11823,7 +11823,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 658,
@@ -11877,7 +11877,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 661,
@@ -11895,7 +11895,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L20-21 Heme & Bilirubin Metabolism"
   },
   {
     "id": 662,
@@ -11913,7 +11913,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 663,
@@ -11931,7 +11931,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 664,
@@ -11949,7 +11949,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 665,
@@ -11985,7 +11985,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 667,
@@ -12003,7 +12003,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 668,
@@ -12057,7 +12057,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 671,
@@ -12093,7 +12093,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L20-21 Heme & Bilirubin Metabolism"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 673,
@@ -12129,7 +12129,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L2 Pyruvate Oxidation & TCA cycle"
   },
   {
     "id": 675,
@@ -12165,7 +12165,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 677,
@@ -12201,7 +12201,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L19 Nutritional Assessment"
   },
   {
     "id": 679,
@@ -12255,7 +12255,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 682,
@@ -12291,7 +12291,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 684,
@@ -12345,7 +12345,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L20-21 Liver Function & Blood Chemistry"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 687,
@@ -12363,7 +12363,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 688,
@@ -12399,7 +12399,7 @@
     "tag": "MBN_51MCQ3",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 690,
@@ -12471,7 +12471,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 694,
@@ -12615,7 +12615,7 @@
     "tag": "MBN2_by AI_Amino acid metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L10-11 Amino Acid & Urea Cycle"
   },
   {
     "id": 702,
@@ -12669,7 +12669,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L5 Gluconeogenesis"
   },
   {
     "id": 705,
@@ -12705,7 +12705,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L10-11 Amino Acid & Urea Cycle"
+    "lecture": "L15-16 Food and Nutrients"
   },
   {
     "id": 707,
@@ -12777,7 +12777,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "Other / Unclassified"
+    "lecture": "L17-18 Digestion, Absorption & Transport"
   },
   {
     "id": 711,
@@ -12795,7 +12795,7 @@
     "tag": "MBN_50MCQ3",
     "source": "real",
     "year": "MBN 50",
-    "lecture": "Other / Unclassified"
+    "lecture": "L1 Mitochondrial Functions"
   },
   {
     "id": 712,
@@ -12849,7 +12849,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L7-8 Lipid Metabolism"
+    "lecture": "L9 Lipoprotein Metabolism"
   },
   {
     "id": 715,
@@ -12867,7 +12867,7 @@
     "tag": "MBN_49MCQ2",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 716,
@@ -12921,7 +12921,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 719,
@@ -12939,7 +12939,7 @@
     "tag": "MBN_51MCQ2",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L7-8 Lipid Metabolism"
   },
   {
     "id": 720,
@@ -12975,7 +12975,7 @@
     "tag": "MBN2_by AI_Liver function by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L1 Mitochondrial Functions"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 722,
@@ -12993,7 +12993,7 @@
     "tag": "MBN_51MCQ4",
     "source": "real",
     "year": "MBN 51",
-    "lecture": "L17-18 Digestion, Absorption & Transport"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 723,
@@ -13065,7 +13065,7 @@
     "tag": "MBN2_by AI_Amino acid metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L2 Pyruvate Oxidation & TCA cycle"
+    "lecture": "L10-11 Amino Acid & Urea Cycle"
   },
   {
     "id": 727,
@@ -13101,7 +13101,7 @@
     "tag": "MBN_49MCQ3",
     "source": "real",
     "year": "MBN 49",
-    "lecture": "L20-21 Heme & Bilirubin Metabolism"
+    "lecture": "L20-21 Liver Function & Blood Chemistry"
   },
   {
     "id": 729,
@@ -13173,7 +13173,7 @@
     "tag": "MBN2_by AI_Integration of metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L9 Lipoprotein Metabolism"
+    "lecture": "L22-23 Integration of Metabolism"
   },
   {
     "id": 733,
@@ -13263,7 +13263,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L19 Nutritional Assessment"
   },
   {
     "id": 738,
@@ -13353,7 +13353,7 @@
     "tag": "MBN2_by AI_Nucleotide metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L10-11 Amino Acid & Urea Cycle"
+    "lecture": "L12-13 Nucleotide Metabolism"
   },
   {
     "id": 743,
@@ -13497,7 +13497,7 @@
     "tag": "MBN2_by AI_Carbohydrate metabolism by AI",
     "source": "ai",
     "year": "AI Generated",
-    "lecture": "L6 Glycogen Metabolism"
+    "lecture": "L3-4 Glycolysis, Fructose & Galactose"
   },
   {
     "id": 751,
@@ -13587,7 +13587,7 @@
     "tag": "MBN2_52FMT",
     "source": "real",
     "year": "MBN2 52FMT",
-    "lecture": "Other / Unclassified"
+    "lecture": "L19 Nutritional Assessment"
   },
   {
     "id": 756,
